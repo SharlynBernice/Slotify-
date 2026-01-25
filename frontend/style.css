@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+}
+
+/* Parking layout */
+#parking {
+    display: grid;
+    grid-template-columns: repeat(5, 80px);
+    gap: 15px;
+    justify-content: center;
+    margin: 30px auto;
+}
+
+/* Parking slot */
+.slot {
+    width: 80px;
+    height: 80px;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+/* Booking status text */
+#status {
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: bold;
+}

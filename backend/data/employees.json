@@ -1,0 +1,51 @@
+{
+  "employees": [
+    {
+      "name": "Alice",
+      "vehicle": "TN01AB1234"
+    },
+    {
+      "name": "Bob",
+      "vehicle": "TN01CD5678"
+    },
+    {
+      "name": "Charlie",
+      "vehicle": "TN01EF9012"
+    },
+    {
+      "name": "David",
+      "vehicle": "TN01GH3456"
+    },
+    {
+      "name": "Eve",
+      "vehicle": "TN01IJ7890"
+    }
+  ],
+  "bookings": [
+    {
+      "vehicle": "TN01AB1234",
+      "slot": 1,
+      "shift": "09:00-17:00"
+    },
+    {
+      "vehicle": "TN01CD5678",
+      "slot": 2,
+      "shift": "09:00-17:00"
+    },
+    {
+      "vehicle": "TN01AB1234",
+      "slot": 3,
+      "shift": "09:00-17:00"
+    },
+    {
+      "vehicle": "TN01AB1234",
+      "slot": 7,
+      "shift": "09:00-17:00"
+    },
+    {
+      "vehicle": "TN01AB1234",
+      "slot": 4,
+      "shift": "09:00-17:00"
+    }
+  ]
+}
